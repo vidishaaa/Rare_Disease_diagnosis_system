@@ -1,0 +1,11 @@
+# Core dependencies for Rare Disease Diagnosis Support System
+streamlit>=1.28.0
+pandas>=2.0.0
+numpy>=1.24.0
+requests>=2.31.0
+
+# Optional dependencies for future enhancements
+# scikit-learn>=1.3.0  # For advanced similarity matching
+# sentence-transformers>=2.2.0  # For embeddings-based similarity
+# plotly>=5.15.0  # For interactive visualizations
+
